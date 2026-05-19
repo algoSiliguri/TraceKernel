@@ -2,7 +2,7 @@
 
 > GitHub Issues + Project board are authoritative. This file is optional handoff context, updated by hand when useful to a fresh session.
 
-**Board:** https://github.com/users/algoSiliguri/projects/`<TBD — see docs/PROJECT_BOARD_SETUP.md>`
+**Board:** https://github.com/users/algoSiliguri/projects/2
 **Issues:** https://github.com/algoSiliguri/TraceKernel/issues
 
 ---
@@ -31,8 +31,11 @@ gh issue create --repo algoSiliguri/TraceKernel \
 2. Read `docs/V2_DESIGN.md` §14 "What To Build First" (the 5-PR roadmap).
 3. Create EPIC-001 (template above).
 4. Create STORY-001 (template above). Body should mirror `docs/V2_DESIGN.md` §14 → PR 1.
-5. *(Optional, one-time)* Follow `docs/PROJECT_BOARD_SETUP.md` to create the GitHub Project board, then replace `<TBD>` above with the project number.
-6. `scripts/story-start.sh <story-number>` and implement PR1 per the design.
+5. `scripts/story-start.sh <story-number>` and implement PR1 per the design.
+
+   (The GitHub Project board exists and is wired into `scripts/_board.sh`.
+   See `docs/PROJECT_BOARD_SETUP.md` for how it was set up — re-run only if
+   you ever delete and recreate the project.)
 
 ## Last Checkpoint
 

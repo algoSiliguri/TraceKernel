@@ -11,3 +11,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - `docs/V2_DESIGN.md`: frozen v2 design from 2026-05-19.
 - Story workflow scripts adapted from Agent_OS (`story-start.sh`,
   `story-done.sh`, `story-close.sh`).
+- GitHub Project board #2 ("TraceKernel") created and linked to the repo.
+  Status options renamed to Inbox / Ready / In Progress / In Review / Done.
+  Custom fields added: Type, Epic, Risk, Verification.
+- `scripts/_board.sh` wired with real GraphQL (bash 3.2 portable);
+  smoke-tested end to end.
