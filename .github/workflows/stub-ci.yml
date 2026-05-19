@@ -1,0 +1,19 @@
+name: stub-ci
+
+# PR0 placeholder. Replaced by real workflows in PR1 (test/typecheck/lint)
+# and PR5 (trace-gate).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  stub:
+    runs-on: ubuntu-latest
+    steps:
+      - name: PR0 placeholder
+        run: |
+          echo "PR0: session-resume scaffolding only. No source yet."
+          echo "Real CI (test/typecheck/lint) lands in PR1."
+          echo "trace-gate.yml lands in PR5."
